@@ -1,4 +1,4 @@
-# MapViewer
+# Map Viewer
 
 A desktop map viewer for geodata, written in C++20 with **Vulkan 1.4**, Qt 6 and Slang
 shaders. The whole earth is streamed as a Web Mercator tile pyramid: elevation,
@@ -9,7 +9,7 @@ This was a learning project to get familiar with modern Vulkan. That's why every
 object is created explicitly through a thin layer of my own RAII wrappers, without
 vulkan-hpp, VMA or `QVulkanWindow`. Qt is only used for the window, input and the UI.
 
-![MapViewer with the layer panel, colored relief and hillshading](media/overview.jpg)
+![Map Viewer with the layer panel, colored relief and hillshading](media/overview.jpg)
 
 ## Features
 
